@@ -1,0 +1,30 @@
+pip install pygame requests
+ollama pull qwen2.5:3b
+
+
+thread para a IA??
+
+Pré definição > Procedural
+A IA decide quantos obstáculos existirão.
+O Python escolhe aleatoriamente onde colocá-los.
+A posição muda a cada mapa.
+As regras impedem obstáculos nas paredes e na frente da cobra.
+
+
+
+comida atual
+     ↓
+cobra pega
+     ↓
+troca imediatamente para o mapa preparado
+     ↓
+gera nova comida
+     ↓
+IA começa a preparar o próximo mapa
+
+
+snake_ia/
+├── main.py
+├── snake.py
+├── map.py
+└── ollama.py
